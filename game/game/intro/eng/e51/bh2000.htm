@@ -1,0 +1,38 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>萬夫莫敵／搶灘登陸戰2000</title>
+</head>
+<body>
+<pre style="font-family: MingLiU, monospace; font-size: 16px;">
+<b>名稱</b>：萬夫莫敵／搶灘登陸戰2000 (Beach Head 2000，英文版)
+<b>簡介</b>：Digital Fusion 2000年出品的搶灘定點射擊遊戲，由WizardWorks代理發行，台灣由
+      英寶格代理進口，但並未中文化 [待補]。
+<IMG SRC="bh2000/game1.jpg">
+
+<IMG SRC="bh2000/game2.jpg">
+<b>保護</b>：無
+<b>備註</b>：英寶格代理版和國外版，只多了兩個防拷用的無用檔，其餘內容完全相同。
+<b>備註</b>：以下為各環境執行結果（建議Win64）：
+
+1.VirtualBox/VMware+XP：進入射擊畫面時，背景全黑，只顯示文字。
+2.86Box 3.11+Win98：執行正常，但進入射擊畫面後轉動視角會當，必須到OPTIONS裡，調成
+  LOW RES（顯示的畫面會較小）。
+3.Win64：請搭配DDrawCompat v0.7.2，配合DDrawCompat.ini：
+
+DisplayAspectRatio = display
+DesktopResolution = 640x480
+DesktopColorDepth = 16
+
+安裝目錄與beachhead子目錄都必須放入。進入射擊畫面時，若顯示畫面都在左上角，則針對
+beachhead\Beachhead16.exe進行下列設定調整：
+
+(1)在640x480螢幕解析度下執行
+(2)停用全螢幕最佳化
+(3)變更高DPI設定-覆寫高DPI縮放比例行為
+
+必須調到直接執行Beachhead16.exe是全螢幕才算成功。
+</pre>
+</body>
+</html>
